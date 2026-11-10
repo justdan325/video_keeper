@@ -61,7 +61,7 @@ public class Test {
 	private static final String URL_YT_CHANNEL_2	= "https://www.youtube.com/c/GreatDepressionCooking";
 	private static final String TYPE_YT_CHANNEL_2 	= "YouTube Channels using \"/c/\"";
 	private static final String TTL_YT_CHANNEL_2 	= "Great Depression Cooking with Clara";
-	private static final String DATE_YT_CHANNEL_2 	= "1.07M Subscribers ~ 62 Videos";
+	private static final String DATE_YT_CHANNEL_2 	= "1.07M Subscribers ~ 66 Videos";
 	private static final String CHNL_YT_CHANNEL_2 	= "Great Depression Cooking with Clara on YouTube";
 	private static final String TIME_YT_CHANNEL_2 	= "";
 	
@@ -108,12 +108,12 @@ public class Test {
 	
 	//Twitch
 	private static final int	TWI_GROUP_NO		= 4;
-	private static final String URL_TWI_MOBILE		= "https://www.twitch.tv/videos/2909973592";
+	private static final String URL_TWI_MOBILE		= "https://www.twitch.tv/videos/2917559603";
 	private static final String TYPE_TWI_MOBILE 	= "Twitch Mobile (and normal since normal gets converted to mobile)";
-	private static final String TTL_TWI_MOBILE 		= "stats, then spire";
+	private static final String TTL_TWI_MOBILE 		= "panic! at the prepare-for-reach-house";
 	private static final String DATE_TWI_MOBILE 	= "";
 	private static final String CHNL_TWI_MOBILE	 	= "ptony on Twitch";
-	private static final String TIME_TWI_MOBILE 	= "2:49:17";
+	private static final String TIME_TWI_MOBILE 	= "1:14:23";
 	
 	//DailyMotion
 	private static final int	DLYMTN_GROUP_NO		= 5;
