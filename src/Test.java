@@ -108,12 +108,12 @@ public class Test {
 	
 	//Twitch
 	private static final int	TWI_GROUP_NO		= 4;
-	private static final String URL_TWI_MOBILE		= "https://www.twitch.tv/videos/2917559603";
+	private static final String URL_TWI_MOBILE		= "https://www.twitch.tv/videos/2948392206";
 	private static final String TYPE_TWI_MOBILE 	= "Twitch Mobile (and normal since normal gets converted to mobile)";
-	private static final String TTL_TWI_MOBILE 		= "panic! at the prepare-for-reach-house";
+	private static final String TTL_TWI_MOBILE 		= "one month till TC comes back from the war";
 	private static final String DATE_TWI_MOBILE 	= "";
-	private static final String CHNL_TWI_MOBILE	 	= "ptony on Twitch";
-	private static final String TIME_TWI_MOBILE 	= "1:14:23";
+	private static final String CHNL_TWI_MOBILE	 	= "Ptony on Twitch";
+	private static final String TIME_TWI_MOBILE 	= "3:30:06";
 	
 	//DailyMotion
 	private static final int	DLYMTN_GROUP_NO		= 5;
