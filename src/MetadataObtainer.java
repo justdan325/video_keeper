@@ -65,7 +65,7 @@ public class MetadataObtainer {
 	
 	public static void main(String[] args) {
 //		System.out.println(fetchHtml("https://vimeo.com/1153335296"));
-		final String URL = "https://www.youtube.com/c/GreatDepressionCooking";
+		final String URL = "https://www.youtube.com/@RhodeIslandRevealed/videos";
 		DataModel model = new DataModel();
 		
 		model.setUseYtdlp(false);
@@ -667,7 +667,18 @@ public class MetadataObtainer {
 					|| urlStr.startsWith(YOUTUBE_CHAN_TOKEN_W_3)) {
 				
 				String prefix = "\"";
-				String suffix = html.contains("subscribers\"}") ? "subscribers\"}" : "subscriber\"}";
+				String suffix;
+				
+				if (html.contains("subscribers\"}")) {
+					suffix = "subscribers\"}";
+				} else if (html.contains("subscriber\"}")) {
+					suffix = "subscriber\"}";
+				} else if (html.contains("subscribers,")) {
+					suffix = "subscribers,";
+				} else {
+					suffix = "subscriber,";
+				}
+				
 				int end = html.indexOf(suffix);
 				int begin = end;
 				boolean foundBegin = false;
