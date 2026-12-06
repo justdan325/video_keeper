@@ -65,7 +65,7 @@ public class MetadataObtainer {
 	
 	public static void main(String[] args) {
 //		System.out.println(fetchHtml("https://vimeo.com/1153335296"));
-		final String URL = "https://www.youtube.com/@RhodeIslandRevealed/videos";
+		final String URL = "https://www.youtube.com/@daviddifranco";
 		DataModel model = new DataModel();
 		
 		model.setUseYtdlp(false);
@@ -693,7 +693,16 @@ public class MetadataObtainer {
 				
 				if (foundBegin) {
 					date = html.substring(begin, end);
-					date += suffix.equals("subscribers\"}") ? "Subscribers" : "Subscriber";
+					
+					if (suffix.equals("subscribers\"}")) {
+						date += "Subscribers";
+					} else if (suffix.equals("subscriber\"}")) {
+						date += "Subscriber";
+					} else if (suffix.equals("subscribers,")) {
+						date += "Subscribers";
+					} else if (suffix.equals("subscriber,")){
+						date += "Subscriber";
+					}
 					
 					suffix = "videos\",\"styleRuns\"";
 					end = html.indexOf(suffix, begin);
