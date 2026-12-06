@@ -1440,9 +1440,6 @@ public class MetadataObtainer {
 					sanitized = sanitized.substring(0, picPreParamInd) + trailingStr.substring(questionInd);
 				} else if (ampersandInd < questionInd) {
 					sanitized = sanitized.substring(0, picPreParamInd) + trailingStr.substring(ampersandInd);
-				} else {
-					//TODO: Should never be able to make it into this block. Remove in the future once stress testing is complete. -DJM 1/9/24 
-					System.err.println("ERROR: Logic for determining whether to split string at \"?\" or \"&\" is not sound.");
 				}
 			} else {
 				sanitized = sanitized.substring(0, picPreParamInd);
